@@ -1,7 +1,6 @@
 # TP 4 : Sockets UDP en mode non-connecté – Service de chat C/S
 
 **Matière :** Développement d'applications réparties – LSI 3 – Faculté des Sciences de Sfax (2026-2027)
-**Auteur :** *Nom Prénom*
 
 ## Structure du projet
 
@@ -12,11 +11,7 @@ TP4-DAR2026/
 └── README.md
 ```
 
-## Compilation et exécution (JDK >= 1.8)
 
-
-Pour l'étape 2 : `java ServeurUDP` puis `java ClientUDP` dans le dossier `etape2`.
-Le client accepte en argument optionnel l'adresse IP du serveur (par défaut `localhost`). Taper `quit` pour quitter.
 
 ## Étape 2 : chat unidirectionnel
 
